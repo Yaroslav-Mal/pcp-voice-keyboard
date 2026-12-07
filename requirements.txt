@@ -1,0 +1,4 @@
+ipykernel
+pyserial
+vosk
+sounddevice
