@@ -1,0 +1,13 @@
+{
+  "cad_valid": true,
+  "solid_count": 1,
+  "step_roundtrip_valid": true,
+  "nominal_frame_interference_mm3": 0.0,
+  "bounding_box_mm": [
+    90.00423069917801,
+    90.00423069917801,
+    112.00211544958901
+  ],
+  "solid_volume_cm3": 261.3566359543156,
+  "note": "Geometry checks only. Physical fit, load capacity and stability are unverified."
+}

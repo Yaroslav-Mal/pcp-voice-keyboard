@@ -1,0 +1,101 @@
+{
+  "revision": "V2 - LEFT of datum, motor face directly on metal, H=0",
+  "parameters": {
+    "revision": "V2 - LEFT of datum, motor face directly on metal, H=0",
+    "units": "mm",
+    "motor_width": 42.3,
+    "motor_length": 34.0,
+    "gap_to_blue_line": 10.0,
+    "motor_face_z": 0.0,
+    "cavity_width": 43.3,
+    "outer_x": 58.0,
+    "outer_y": 62.0,
+    "base_thickness": 6.0,
+    "post_top_z": 30.0,
+    "cap_thickness": 6.0,
+    "post_offset_x": 20.0,
+    "post_offset_y": 26.5,
+    "nut_z": 8.0,
+    "nut_width": 7.2,
+    "nut_height": 3.5,
+    "anchor_centers": [
+      [
+        -15.0,
+        36.0
+      ],
+      [
+        -15.0,
+        -36.0
+      ]
+    ],
+    "anchor_slot_width": 10.4,
+    "anchor_slot_length": 16.4,
+    "pulley_center_from_motor_face_reference": 16.0,
+    "shaft_length_reference": 20.0,
+    "motor_center_x": -31.15
+  },
+  "parts": {
+    "01_floorless_cradle": {
+      "valid_step": true,
+      "watertight_stl": true,
+      "solids": 1,
+      "volume_mm3": 19053.27,
+      "bounds_mm": [
+        58.0,
+        94.0,
+        30.0
+      ]
+    },
+    "02_rear_hold_down": {
+      "valid_step": true,
+      "watertight_stl": true,
+      "solids": 1,
+      "volume_mm3": 14354.62,
+      "bounds_mm": [
+        58.0,
+        62.0,
+        6.0
+      ]
+    },
+    "03_side_shim_0p4mm": {
+      "valid_step": true,
+      "watertight_stl": true,
+      "solids": 1,
+      "volume_mm3": 48.0,
+      "bounds_mm": [
+        20.0,
+        6.0,
+        0.4
+      ]
+    },
+    "04_fit_gauge": {
+      "valid_step": true,
+      "watertight_stl": true,
+      "solids": 1,
+      "volume_mm3": 2427.73,
+      "bounds_mm": [
+        58.0,
+        94.0,
+        1.2
+      ]
+    }
+  },
+  "checks": {
+    "motor_face_z_mm": 0.0,
+    "right_body_edge_x_mm": -10.0,
+    "added_material_below_motor_face_mm3": 0.0,
+    "base_motor_intersection_mm3": 0.0,
+    "cap_motor_intersection_mm3": 0.0,
+    "mount_pulley_intersection_mm3": 0.0,
+    "cap_to_post_gap_mm": 4.0,
+    "M4x35_tip_z_without_washer_mm": 5.0,
+    "screw_reaches_nut_bottom": true
+  },
+  "limits": [
+    "H=0 is based on user-confirmed physical alignment, not a measurement of wheel height.",
+    "Anchor coordinates remain photo estimates; check with fit gauge.",
+    "Existing plate and opening below motor remain unmeasured; old black unit must not obstruct installation.",
+    "Ordinary belt loops around guide V wheels collide with profile/contact regions; drivetrain path not solved.",
+    "No strength/temperature/load test and no direct SOLIDWORKS application test."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "plate_width": 90.0,
+  "plate_height": 65.0,
+  "plate_thickness": 6.0,
+  "plate_corner_radius": 4.0,
+  "plate_slot_length": 20.0,
+  "plate_slot_width": 3.5,
+  "plate_slot_x": 45.0,
+  "plate_slot_z": [
+    17.5,
+    47.5
+  ],
+  "guide_width": 24.0,
+  "guide_height": 60.0,
+  "guide_back_thickness": 4.0,
+  "guide_projection": 20.0,
+  "guide_boss_height": 8.0,
+  "rod_diameter": 6.0,
+  "guide_bore": 6.4,
+  "clamp_bore": 6.2,
+  "m3_clearance": 3.4,
+  "guide_mount_x": 12.0,
+  "guide_mount_z": [
+    15.0,
+    45.0
+  ],
+  "servo_ASSUMED_body_width": 24.0,
+  "servo_ASSUMED_body_depth": 13.0,
+  "servo_ASSUMED_body_height": 24.0,
+  "servo_clearance_per_side": 0.3,
+  "servo_ASSUMED_mount_pitch": 28.0,
+  "servo_ASSUMED_mount_hole": 2.4,
+  "portal_ASSUMED_m4_clearance": 4.5,
+  "switch_ASSUMED_hole_pitch": 9.5,
+  "NOTES": "All millimetres. ASSUMED dimensions must be measured before printing. Ender carriage holes intentionally absent."
+}

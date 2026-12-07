@@ -1,0 +1,107 @@
+{
+  "coordinate_system": "+X along beam, +Y toward photo top, +Z upward; press is -Z",
+  "parts": {
+    "01_over_beam_bracket": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 21994.05,
+      "bbox_mm": [
+        34.0,
+        50.0,
+        73.0
+      ]
+    },
+    "02_top_spacer": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 1505.15,
+      "bbox_mm": [
+        28.0,
+        12.0,
+        6.0
+      ]
+    },
+    "03_FS90_side_holder": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 6596.06,
+      "bbox_mm": [
+        34.0,
+        41.0,
+        28.0
+      ]
+    },
+    "04_plunger_guide": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 8641.01,
+      "bbox_mm": [
+        59.0,
+        37.0,
+        17.0
+      ]
+    },
+    "05_downward_plunger": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 1372.45,
+      "bbox_mm": [
+        10.0,
+        10.0,
+        44.0
+      ]
+    },
+    "00A_mount_test": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 403.09,
+      "bbox_mm": [
+        28.0,
+        12.0,
+        1.6
+      ]
+    },
+    "00B_servo_test": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 958.68,
+      "bbox_mm": [
+        40.0,
+        23.0,
+        1.6
+      ]
+    },
+    "00C_slide_test": {
+      "valid_single_solid": true,
+      "step_roundtrip": true,
+      "volume_mm3": 1062.87,
+      "bbox_mm": [
+        20.0,
+        14.0,
+        5.0
+      ]
+    }
+  },
+  "physical_fit_verified": false,
+  "printed_parts_no_collisions": true,
+  "checked_downward_stroke_mm": 4.0,
+  "FS90_reference_clear": true,
+  "reserved_beam_envelope_clear": true,
+  "reserved_beam_y_mm": [
+    -30.0,
+    10.0
+  ],
+  "reserved_beam_z_mm": [
+    -45.0,
+    -5.0
+  ],
+  "beam_is_measured": false,
+  "stock_horn_actual_fit_verified": false,
+  "horn_approx_sweep_checked_deg": [
+    0,
+    40
+  ],
+  "mount_pitch_photo_estimate_mm": 14.0,
+  "tip_rest_z_mm": -78,
+  "tip_pressed_z_mm": -82
+}

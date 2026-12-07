@@ -1,0 +1,15 @@
+{
+  "profile_width_mm": 40.0,
+  "total_fit_clearance_mm": 0.6,
+  "frame_underside_height_mm": 100.0,
+  "socket_depth_mm": 12.0,
+  "outer_wall_mm": 4.0,
+  "seat_floor_mm": 6.0,
+  "head_size_mm": 68.0,
+  "column_size_mm": 40.0,
+  "base_size_mm": 90.0,
+  "base_thickness_mm": 6.0,
+  "base_corner_radius_mm": 5.0,
+  "gusset_thickness_mm": 6.0,
+  "gusset_top_mm": 60.0
+}

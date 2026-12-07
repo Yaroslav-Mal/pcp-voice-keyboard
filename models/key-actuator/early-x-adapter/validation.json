@@ -1,0 +1,12 @@
+{
+  "solid_valid": true,
+  "solids": 1,
+  "step_reimport": true,
+  "volume_mm3": 5475.296059060905,
+  "envelope_mm": [
+    28,
+    44,
+    5
+  ],
+  "mounting_dimensions": "PHOTO ESTIMATES; physically unverified"
+}

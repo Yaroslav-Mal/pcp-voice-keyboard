@@ -1,0 +1,79 @@
+{
+  "1": {
+    "file": "01_corner_1_plain.step",
+    "solid_count": 1,
+    "volume_cm3": 304.8,
+    "bounds_mm": [
+      116.0,
+      88.0,
+      158.0
+    ],
+    "rail_seating_areas_mm2": {
+      "narrow rail": 1339.6,
+      "wide rail": 1546.5
+    },
+    "reference_overlap_mm3": {
+      "lower fastener": 0
+    }
+  },
+  "2": {
+    "file": "02_corner_2_offset_bolt.step",
+    "solid_count": 1,
+    "volume_cm3": 296.5,
+    "bounds_mm": [
+      116.0,
+      88.0,
+      158.0
+    ],
+    "rail_seating_areas_mm2": {
+      "narrow rail": 1182.2,
+      "wide rail": 1560.0
+    },
+    "reference_overlap_mm3": {
+      "black bolt": 0,
+      "lower fastener": 0
+    }
+  },
+  "3": {
+    "file": "03_corner_3_roller_bolts.step",
+    "solid_count": 1,
+    "volume_cm3": 279.8,
+    "bounds_mm": [
+      116.0,
+      88.0,
+      158.0
+    ],
+    "rail_seating_areas_mm2": {
+      "narrow rail": 1337.3,
+      "wide rail": 1524.0
+    },
+    "reference_overlap_mm3": {
+      "black bolt": 0,
+      "silver washer and stud": 0,
+      "roller radial envelope": 0,
+      "moving belt envelope": 0
+    }
+  },
+  "4": {
+    "file": "04_corner_4_motor.step",
+    "solid_count": 1,
+    "volume_cm3": 317.8,
+    "bounds_mm": [
+      116.0,
+      88.0,
+      158.0
+    ],
+    "rail_seating_areas_mm2": {
+      "narrow rail": 898.4,
+      "wide rail": 1014.0
+    },
+    "reference_overlap_mm3": {
+      "motor housing": 0,
+      "round spacer": 0,
+      "motor socket": 0,
+      "plug and bent cable in opening": 0,
+      "first frame bolt": 0,
+      "second frame bolt": 0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "cad_valid": true,
+  "solid_count": 1,
+  "step_roundtrip": true,
+  "size_mm": [
+    120.80211544958901,
+    90.00423069917801,
+    112.00211544958901
+  ],
+  "cad_volume_cm3": 333.8274090615486,
+  "motor_pocket": {
+    "tray": 68.0,
+    "wall": 4.0,
+    "inner_width": 42.8,
+    "inner_depth": 42.8,
+    "x": 30.0,
+    "y": -34.0,
+    "cx": 55.4,
+    "cy": -8.600000000000001,
+    "outer_width": 50.8,
+    "outer_depth": 50.8,
+    "seat_z": 66.93,
+    "bottom_z": 61.93000000000001,
+    "top_z": 100.0
+  },
+  "collisions_mm3": {
+    "motor_body": 0.0,
+    "assumed_connector": 0.0,
+    "illustrative_cable_route": 0.0
+  },
+  "vertical_insertion_path_clear": true,
+  "stl": {
+    "triangle_count": 666,
+    "closed_manifold": true,
+    "consistent_winding": true,
+    "connected_mesh": true,
+    "volume_cm3": 333.8271445142598
+  },
+  "limitations": [
+    "Motor depth assumed equal to measured width (square body).",
+    "Connector width and vertical position assumed for envelope check.",
+    "No real-world fit, thermal, stability or load test performed.",
+    "Frame tray follows approved concept; belt alignment must be checked on assembly."
+  ]
+}

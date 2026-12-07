@@ -1,6 +1,14 @@
 __pycache__/
 *.py[cod]
-.venv/
 .ipynb_checkpoints/
-calibration.json
-calibration.tmp
+.venv/
+.env
+.env.*
+.cad_deps/
+_build/
+*.SLDPRT~
+*.SLDASM~
+Thumbs.db
+Desktop.ini
+/software/keyboard-console/calibration.json
+/software/keyboard-console/calibration.tmp

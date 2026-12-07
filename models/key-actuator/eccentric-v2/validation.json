@@ -1,0 +1,906 @@
+{
+  "units": "mm",
+  "parameters": {
+    "units": "mm",
+    "revision": "V2 rearward 9 mm, boss clearance, narrowed and relieved mounting base",
+    "mount_hole_outer_span_measured": 19.37,
+    "mount_hole_diameter_measured": 5.32,
+    "table_below_mount_measured": 150.0,
+    "keyboard_height_assumed": 25.0,
+    "raised_tip_gap": 1.0,
+    "motor_width_reference": 42.3,
+    "motor_body_length_reference": 34.0,
+    "motor_mount_pitch_assumed": 31.0,
+    "motor_shaft_diameter_assumed": 5.0,
+    "motor_shaft_length_assumed": 20.0,
+    "motor_boss_diameter_assumed": 22.0,
+    "motor_axis_z": 35.0,
+    "motor_flange_thickness": 6.0,
+    "base_width": 50.0,
+    "base_y_min": -34.0,
+    "base_y_max": 6.0,
+    "mount_hole_row_y": -25.0,
+    "old_mount_hole_row_y": -16.0,
+    "mount_boss_clearance_diameter": 6.0,
+    "mount_entry_diameter": 7.2,
+    "mount_entry_depth": 1.0,
+    "base_tongue_width": 26.0,
+    "tongue_flare_start_y": -8.0,
+    "wheel_relief_center_x": 19.0,
+    "wheel_relief_center_y": -14.0,
+    "wheel_relief_radius": 10.5,
+    "wheel_relief_height": 14.0,
+    "wheel_head_proxy_radius": 6.5,
+    "wheel_head_proxy_height": 13.0,
+    "cam_radius": 14.0,
+    "eccentricity": 2.5,
+    "cam_front_y": 24.0,
+    "cam_thickness": 8.0,
+    "hub_rear_y": 7.0,
+    "shaft_bore_clearance": 0.2,
+    "plunger_side": 12.0,
+    "guide_total_clearance": 0.6,
+    "plunger_axis_y": 23.0,
+    "upper_guide_bottom_z": -16.0,
+    "lower_guide_bottom_z": -84.0,
+    "guide_height": 12.0,
+    "plunger_bottom_z": -96.0,
+    "pad_width": 32.0,
+    "pad_depth": 12.0,
+    "pad_thickness": 6.0,
+    "tip_bolt_length": 50.0,
+    "tip_bolt_diameter": 5.0,
+    "tip_cap_height": 6.0,
+    "tip_cap_outer_diameter": 13.0,
+    "tip_keyboard_height_range": [
+      15.0,
+      40.0
+    ],
+    "spring_free_length_target": 22.0,
+    "spring_max_solid_height": 11.5,
+    "spring_inner_diameter_min": 18.0,
+    "spring_outer_diameter_max": 22.0,
+    "spring_reference_wire": 1.0,
+    "spring_reference_mean_diameter": 21.0,
+    "spring_reference_turns": 7.0
+  },
+  "derived": {
+    "mount_pitch": 14.05,
+    "key_top_z_nominal": -125.0,
+    "raised_tip_z_nominal": -124.0,
+    "full_cam_stroke": 5.0,
+    "pad_top_z_home": 23.5,
+    "finger_printed_length": 119.5,
+    "guide_center_spacing": 68.0,
+    "spring_installed_length_home": 18.5,
+    "spring_installed_length_pressed": 13.5,
+    "nominal_tip_bolt_head_top_z": -118.0,
+    "tip_adjustment_key_distance_range": [
+      110,
+      135
+    ],
+    "mount_hole_row_y": -25.0,
+    "mount_hole_shift_y": -9.0,
+    "boss_radial_clearance": 0.33999999999999986,
+    "mount_hole_centers_xy": [
+      [
+        -7.025,
+        -25.0
+      ],
+      [
+        7.025,
+        -25.0
+      ]
+    ],
+    "rear_edge_to_hole_center": 9.0
+  },
+  "parts": {
+    "01_body": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 61439.118,
+      "assembled_bounds_mm": [
+        50.0,
+        70.0,
+        146.0
+      ]
+    },
+    "02_finger_integral": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 18259.083,
+      "assembled_bounds_mm": [
+        32.0,
+        24.0,
+        119.5
+      ]
+    },
+    "03_eccentric_clamp": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 7187.907,
+      "assembled_bounds_mm": [
+        28.0,
+        17.0,
+        28.0
+      ]
+    },
+    "04_soft_tip_TPU_optional": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 586.76,
+      "assembled_bounds_mm": [
+        13.0,
+        13.0,
+        6.0
+      ]
+    },
+    "05_mount_template": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 1297.722,
+      "assembled_bounds_mm": [
+        50.0,
+        40.0,
+        1.2
+      ]
+    },
+    "06_fit_coupon": {
+      "valid_step": true,
+      "closed_single_body_stl": true,
+      "volume_mm3": 7017.077,
+      "assembled_bounds_mm": [
+        58.0,
+        24.0,
+        6.0
+      ]
+    }
+  },
+  "motion": [
+    {
+      "angle_deg": 0,
+      "stroke_mm": 0.0,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.572527594031472e-16
+    },
+    {
+      "angle_deg": 10,
+      "stroke_mm": 0.03798,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.580361673049448e-15
+    },
+    {
+      "angle_deg": 20,
+      "stroke_mm": 0.15077,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 30,
+      "stroke_mm": 0.33494,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.66205343881779e-15
+    },
+    {
+      "angle_deg": 40,
+      "stroke_mm": 0.58489,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 50,
+      "stroke_mm": 0.89303,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 60,
+      "stroke_mm": 1.25,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 1.7763568394002505e-15
+    },
+    {
+      "angle_deg": 70,
+      "stroke_mm": 1.64495,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 80,
+      "stroke_mm": 2.06588,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 4.440892098500626e-16
+    },
+    {
+      "angle_deg": 90,
+      "stroke_mm": 2.5,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.552713678800501e-15
+    },
+    {
+      "angle_deg": 100,
+      "stroke_mm": 2.93412,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.229248575812844e-15
+    },
+    {
+      "angle_deg": 110,
+      "stroke_mm": 3.35505,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 120,
+      "stroke_mm": 3.75,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 1.7763568394002505e-15
+    },
+    {
+      "angle_deg": 130,
+      "stroke_mm": 4.10697,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.32410687763558e-15
+    },
+    {
+      "angle_deg": 140,
+      "stroke_mm": 4.41511,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 150,
+      "stroke_mm": 4.66506,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 160,
+      "stroke_mm": 4.84923,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.32410687763558e-15
+    },
+    {
+      "angle_deg": 170,
+      "stroke_mm": 4.96202,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 1.3322676295501878e-15
+    },
+    {
+      "angle_deg": 180,
+      "stroke_mm": 5.0,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 1.0397118180020734e-15
+    },
+    {
+      "angle_deg": 190,
+      "stroke_mm": 4.96202,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.119291619286993e-15
+    },
+    {
+      "angle_deg": 200,
+      "stroke_mm": 4.84923,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.160723346098895e-15
+    },
+    {
+      "angle_deg": 210,
+      "stroke_mm": 4.66506,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.552713678800501e-15
+    },
+    {
+      "angle_deg": 220,
+      "stroke_mm": 4.41511,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.160723346098895e-15
+    },
+    {
+      "angle_deg": 230,
+      "stroke_mm": 4.10697,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 0.0
+    },
+    {
+      "angle_deg": 240,
+      "stroke_mm": 3.75,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 250,
+      "stroke_mm": 3.35505,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.552713678800501e-15
+    },
+    {
+      "angle_deg": 260,
+      "stroke_mm": 2.93412,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 7.160723346098895e-15
+    },
+    {
+      "angle_deg": 270,
+      "stroke_mm": 2.5,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 4.440892098500626e-16
+    },
+    {
+      "angle_deg": 280,
+      "stroke_mm": 2.06588,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.66205343881779e-15
+    },
+    {
+      "angle_deg": 290,
+      "stroke_mm": 1.64495,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 300,
+      "stroke_mm": 1.25,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 310,
+      "stroke_mm": 0.89303,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 320,
+      "stroke_mm": 0.58489,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 330,
+      "stroke_mm": 0.33494,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 340,
+      "stroke_mm": 0.15077,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 8.881784197001252e-16
+    },
+    {
+      "angle_deg": 350,
+      "stroke_mm": 0.03798,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 3.580361673049448e-15
+    },
+    {
+      "angle_deg": 360,
+      "stroke_mm": 0.0,
+      "intersection_mm3": {
+        "body_finger": 0,
+        "body_cam": 0,
+        "cam_finger": 0,
+        "motor_cam": 0,
+        "body_tip_bolt": 0
+      },
+      "cam_follower_gap_mm": 5.65315928491622e-16
+    }
+  ],
+  "limitations": [
+    "Carriage hole pitch and diameter, and 150 mm table offset come from user measurements.",
+    "Keyboard height 25 mm is a placeholder; adjustable tip accommodates 15..40 mm keyboard height with 1 mm initial gap.",
+    "Motor body dimensions reused from earlier CAD; motor pattern, shaft, boss and shaft length require physical confirmation.",
+    "Hole row shifted rearward 9 mm from V1 following user instruction; no new absolute plate-edge measurement was provided.",
+    "Raised bosses measured outside span 19.37 mm, diameter 5.32 mm; through holes 6.0 mm with 7.2 mm underside entrance.",
+    "Wheel-head proxy locations and sizes are conservative estimates from photos, not measured dimensions. Real carriage fit still needs confirmation.",
+    "Boss height, internal thread, actual wheel hardware and plate thickness remain unmeasured.",
+    "Motion checks cover nominal rigid CAD solids; spring friction, wear, load, printed tolerances and clamp grip are untested.",
+    "No sensor. Manual initialization is required; spring is not a guaranteed power-off retraction.",
+    "STEP exchange solids are not native SolidWorks feature trees; not opened in SolidWorks here."
+  ],
+  "boss_insertion_checks": [
+    {
+      "x": -7.025,
+      "body_lift_mm": 0,
+      "collision_mm3": 0
+    },
+    {
+      "x": 7.025,
+      "body_lift_mm": 0,
+      "collision_mm3": 0
+    },
+    {
+      "x": -7.025,
+      "body_lift_mm": 1,
+      "collision_mm3": 0
+    },
+    {
+      "x": 7.025,
+      "body_lift_mm": 1,
+      "collision_mm3": 0
+    },
+    {
+      "x": -7.025,
+      "body_lift_mm": 3,
+      "collision_mm3": 0
+    },
+    {
+      "x": 7.025,
+      "body_lift_mm": 3,
+      "collision_mm3": 0
+    },
+    {
+      "x": -7.025,
+      "body_lift_mm": 6,
+      "collision_mm3": 0
+    },
+    {
+      "x": 7.025,
+      "body_lift_mm": 6,
+      "collision_mm3": 0
+    },
+    {
+      "x": -7.025,
+      "body_lift_mm": 10,
+      "collision_mm3": 0
+    },
+    {
+      "x": 7.025,
+      "body_lift_mm": 10,
+      "collision_mm3": 0
+    }
+  ],
+  "estimated_wheel_envelope_checks": [
+    {
+      "head_center_xy": [
+        -21.5,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 4.271844044580847
+    },
+    {
+      "head_center_xy": [
+        -21.5,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 4.12695014804463
+    },
+    {
+      "head_center_xy": [
+        -21.5,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.16193818698638
+    },
+    {
+      "head_center_xy": [
+        -19.0,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.432111963067403
+    },
+    {
+      "head_center_xy": [
+        -19.0,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 3.9999999999999987
+    },
+    {
+      "head_center_xy": [
+        -19.0,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.0
+    },
+    {
+      "head_center_xy": [
+        -16.5,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 0.7984378812835735
+    },
+    {
+      "head_center_xy": [
+        -16.5,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 1.5
+    },
+    {
+      "head_center_xy": [
+        -16.5,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 0.7984378812835744
+    },
+    {
+      "head_center_xy": [
+        16.5,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 0.7984378812835725
+    },
+    {
+      "head_center_xy": [
+        16.5,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 1.5
+    },
+    {
+      "head_center_xy": [
+        16.5,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 0.798437881283574
+    },
+    {
+      "head_center_xy": [
+        19.0,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.4321119630674044
+    },
+    {
+      "head_center_xy": [
+        19.0,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 3.999999999999999
+    },
+    {
+      "head_center_xy": [
+        19.0,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.0
+    },
+    {
+      "head_center_xy": [
+        21.5,
+        -16.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 4.2718440445808445
+    },
+    {
+      "head_center_xy": [
+        21.5,
+        -14.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 4.126950148044632
+    },
+    {
+      "head_center_xy": [
+        21.5,
+        -12.0
+      ],
+      "head_diameter_mm": 13.0,
+      "head_height_mm": 13.0,
+      "clear": true,
+      "min_distance_mm": 2.1619381869863807
+    }
+  ],
+  "adjustment_checks": [
+    {
+      "keyboard_height_mm": 15,
+      "cam_angle_deg": 0,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 15,
+      "cam_angle_deg": 90,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 15,
+      "cam_angle_deg": 180,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 25,
+      "cam_angle_deg": 0,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 25,
+      "cam_angle_deg": 90,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 25,
+      "cam_angle_deg": 180,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 40,
+      "cam_angle_deg": 0,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 40,
+      "cam_angle_deg": 90,
+      "clear": true
+    },
+    {
+      "keyboard_height_mm": 40,
+      "cam_angle_deg": 180,
+      "clear": true
+    }
+  ],
+  "checks": {
+    "all_rigid_motion_samples_clear": true,
+    "cam_contact_all_samples": true,
+    "manual_assembly_path": "Insert finger and spring from above before mounting eccentric; insert nut from front and tip bolt from below.",
+    "spring_min_compression_clearance_mm": 2.0,
+    "reference_spring_home_clear": true,
+    "assemblies_step_reimport_valid": true
+  }
+}

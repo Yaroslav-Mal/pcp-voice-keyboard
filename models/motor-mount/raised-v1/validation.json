@@ -1,0 +1,131 @@
+{
+  "parameters": {
+    "status": "LAYOUT PROTOTYPE - final motor height and plate fit unverified",
+    "units": "mm",
+    "motor_axis_x": 31.15,
+    "motor_axis_y": 0.0,
+    "motor_face_height": 32.0,
+    "motor_body_width": 42.3,
+    "motor_body_length": 34.0,
+    "motor_hole_pitch": 31.0,
+    "motor_hole_diameter": 3.4,
+    "boss_clearance_diameter": 22.6,
+    "shaft_diameter_reference": 5.0,
+    "shaft_projection_reference": 20.0,
+    "top_plate_thickness": 6.0,
+    "base_thickness": 6.0,
+    "wall_thickness": 8.0,
+    "plate_width_x": 52.0,
+    "plate_width_y": 62.0,
+    "base_anchors": [
+      [
+        -15.0,
+        36.0
+      ],
+      [
+        -15.0,
+        -36.0
+      ],
+      [
+        45.0,
+        0.0
+      ]
+    ],
+    "anchor_slot_width": 10.4,
+    "anchor_slot_length": 16.4,
+    "bridge_screw_centers": [
+      [
+        22.15,
+        27
+      ],
+      [
+        48.15,
+        27
+      ],
+      [
+        22.15,
+        -27
+      ],
+      [
+        48.15,
+        -27
+      ]
+    ],
+    "bridge_screw_diameter": 4.5,
+    "nut_width": 7.2,
+    "nut_height": 3.5,
+    "reference_tab_height": 20.0,
+    "reference_tab_width_y": 38.0
+  },
+  "parts": {
+    "01_bridge_base": {
+      "valid_brep": true,
+      "solids": 1,
+      "watertight_stl": true,
+      "volume_mm3": 22033.37,
+      "dimensions_mm": [
+        82.15,
+        92.0,
+        26.0
+      ],
+      "stl_faces": 8912
+    },
+    "02_motor_plate": {
+      "valid_brep": true,
+      "solids": 1,
+      "watertight_stl": true,
+      "volume_mm3": 16316.89,
+      "dimensions_mm": [
+        52.0,
+        62.0,
+        6.0
+      ],
+      "stl_faces": 6376
+    },
+    "03_spacer_5mm_print_2": {
+      "valid_brep": true,
+      "solids": 1,
+      "watertight_stl": true,
+      "volume_mm3": 1916.66,
+      "dimensions_mm": [
+        52.0,
+        8.0,
+        5.0
+      ],
+      "stl_faces": 1924
+    },
+    "04_footprint_gauge": {
+      "valid_brep": true,
+      "solids": 1,
+      "watertight_stl": true,
+      "volume_mm3": 3241.89,
+      "dimensions_mm": [
+        82.15,
+        92.0,
+        1.2
+      ],
+      "stl_faces": 3696
+    }
+  },
+  "geometry_checks": {
+    "base_top_intersection_mm3": 0.0,
+    "mount_motor_interference_mm3": 0.0,
+    "mount_pulley_interference_mm3": 0.0,
+    "shaft_tip_above_plate_mm": 12.0,
+    "tab_top_to_top_plate_bottom_reference_mm": 6.0,
+    "reference_diagonal_belt_paths": {
+      "(-1, -1)": 0.0,
+      "(-1, 1)": 0.0,
+      "(1, -1)": 0.0,
+      "(1, 1)": 0.0
+    }
+  },
+  "unverified": [
+    "Actual plate, upright tab and rail geometry",
+    "Belt plane and pulley position",
+    "Existing roller bolt dimensions, length and spacer stack",
+    "Exact motor variant and mounting thread depth",
+    "Strength, temperature and loaded operation",
+    "Opening in SOLIDWORKS itself not tested"
+  ]
+}

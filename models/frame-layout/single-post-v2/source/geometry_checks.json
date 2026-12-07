@@ -1,0 +1,86 @@
+[
+  {
+    "file": "01_Z_backplate_CARRIAGE_FIT_REQUIRED",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 71517.84
+  },
+  {
+    "file": "02_Z_rod_support",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 25175.8
+  },
+  {
+    "file": "03_Z_motor_bracket_NEMA17_CHECK",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 17595.02
+  },
+  {
+    "file": "04_Z_slider_NUT_FIT_REQUIRED",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 45103.38
+  },
+  {
+    "file": "05_finger_spring_guide",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 6042.41
+  },
+  {
+    "file": "06_finger_stop_collar",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 975.05
+  },
+  {
+    "file": "07_soft_tip_holder",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1799.39
+  },
+  {
+    "file": "08_keyboard_stop",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 4127.37
+  },
+  {
+    "file": "09_keyboard_clamp",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 5873.14
+  },
+  {
+    "file": "10_Z_limit_mount_SENSOR_FIT_REQUIRED",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 4042.32
+  },
+  {
+    "file": "11_Z_limit_flag",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 2486.52
+  },
+  {
+    "file": "12_cable_clip",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1319.68
+  },
+  {
+    "file": "13_alignment_corner_FRAME_FIT_REQUIRED",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 20789.8
+  },
+  {
+    "file": "00_fit_coupon",
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 9720.99
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "01_adapter": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 8065.19,
+    "bbox_mm": [
+      56.0,
+      31.0,
+      5.0
+    ]
+  },
+  "02_spacer": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 1505.15,
+    "bbox_mm": [
+      28.0,
+      12.0,
+      6.0
+    ]
+  },
+  "03_FS90_holder": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 4404.06,
+    "bbox_mm": [
+      20.0,
+      40.0,
+      28.0
+    ]
+  },
+  "04_plunger_guide": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 5869.85,
+    "bbox_mm": [
+      25.0,
+      13.0,
+      44.0
+    ]
+  },
+  "05_plunger": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 1231.08,
+    "bbox_mm": [
+      10.0,
+      10.0,
+      39.0
+    ]
+  },
+  "00A_mount_test": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 403.09,
+    "bbox_mm": [
+      28.0,
+      12.0,
+      1.6
+    ]
+  },
+  "00B_servo_test": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 958.68,
+    "bbox_mm": [
+      40.0,
+      23.0,
+      1.6
+    ]
+  },
+  "00C_slide_test": {
+    "valid_single_solid": true,
+    "step_roundtrip": true,
+    "volume_mm3": 1062.87,
+    "bbox_mm": [
+      20.0,
+      14.0,
+      5.0
+    ]
+  },
+  "checks": {
+    "printed_part_collisions": [
+      {
+        "a": "01_adapter",
+        "b": "02_spacer",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "01_adapter",
+        "b": "03_FS90_holder",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "01_adapter",
+        "b": "04_plunger_guide",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "01_adapter",
+        "b": "05_plunger",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "02_spacer",
+        "b": "03_FS90_holder",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "02_spacer",
+        "b": "04_plunger_guide",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "02_spacer",
+        "b": "05_plunger",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "03_FS90_holder",
+        "b": "04_plunger_guide",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "03_FS90_holder",
+        "b": "05_plunger",
+        "intersection_mm3": 0.0
+      },
+      {
+        "a": "04_plunger_guide",
+        "b": "05_plunger",
+        "intersection_mm3": 0.0
+      }
+    ],
+    "plunger_stroke_checked_mm": 4,
+    "servo_envelope_clear": true,
+    "physical_fit_verified": false,
+    "spring_and_horn_not_verified": true,
+    "mount_hole_spacing_mm": "14 photo estimate; slots allow 8 to 20",
+    "flange_25x41": "not used as mounting surface; depth/orientation unverified"
+  }
+}

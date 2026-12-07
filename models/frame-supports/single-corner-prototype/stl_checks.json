@@ -1,0 +1,14 @@
+{
+  "socket_fit_test_W40.stl": {
+    "triangles": 36,
+    "closed_manifold_edges": true,
+    "positive_signed_volume": true,
+    "volume_cm3": 40.6507197857666
+  },
+  "stand_DRAFT_H100_W40.stl": {
+    "triangles": 548,
+    "closed_manifold_edges": true,
+    "positive_signed_volume": true,
+    "volume_cm3": 261.3563704099537
+  }
+}

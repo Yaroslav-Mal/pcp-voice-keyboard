@@ -1,0 +1,34 @@
+{
+  "revision": "V2 - LEFT of datum, motor face directly on metal, H=0",
+  "units": "mm",
+  "motor_width": 42.3,
+  "motor_length": 34.0,
+  "gap_to_blue_line": 10.0,
+  "motor_face_z": 0.0,
+  "cavity_width": 43.3,
+  "outer_x": 58.0,
+  "outer_y": 62.0,
+  "base_thickness": 6.0,
+  "post_top_z": 30.0,
+  "cap_thickness": 6.0,
+  "post_offset_x": 20.0,
+  "post_offset_y": 26.5,
+  "nut_z": 8.0,
+  "nut_width": 7.2,
+  "nut_height": 3.5,
+  "anchor_centers": [
+    [
+      -15.0,
+      36.0
+    ],
+    [
+      -15.0,
+      -36.0
+    ]
+  ],
+  "anchor_slot_width": 10.4,
+  "anchor_slot_length": 16.4,
+  "pulley_center_from_motor_face_reference": 16.0,
+  "shaft_length_reference": 20.0,
+  "motor_center_x": -31.15
+}
